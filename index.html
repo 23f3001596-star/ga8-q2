@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/markdown/markdown.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/highlight/highlight.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/math/math.js"></script>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1 -->
+      <section>
+        <h2>Quarterly Earnings Report</h2>
+        <p>Technical Consultant</p>
+        <p><strong>23f3001596@ds.study.iitm.ac.in</strong></p>
+
+        <aside class="notes">
+          Introduce yourself and mention the purpose of the report.
+        </aside>
+      </section>
+
+      <!-- Markdown slide -->
+      <section data-markdown>
+        <textarea data-template>
+# Earnings Overview (Markdown Slide)
+
+- Revenue increased by **12%**
+- Operating margin improved  
+- Growth driven by digital products
+
+Notes:
+- This slide is written fully in Markdown.
+- Explain each point briefly.
+        </textarea>
+      </section>
+
+      <!-- Fragments slide -->
+      <section>
+        <h2>Key Highlights</h2>
+
+        <p class="fragment fade-in">Growth in retail banking</p>
+        <p class="fragment fade-in">Increase in digital payments</p>
+        <p class="fragment fade-in">Improved asset quality</p>
+
+        <aside class="notes">
+          Each point appears one by one using fragments.
+        </aside>
+      </section>
+
+      <!-- Code sample -->
+      <section>
+        <h3>Algorithm Example (Code Highlighting)</h3>
+
+<pre><code class="language-python">
+def calculate_return(present, future):
+    return (future - present) / present
+</code></pre>
+
+        <aside class="notes">
+          Demonstrate how a simple financial calculation works.
+        </aside>
+      </section>
+
+      <!-- Math slide -->
+      <section>
+        <h2>Financial Formula</h2>
+        <p>Return on Investment (ROI):</p>
+
+        <p>$$ ROI = \frac{Net\ Profit}{Cost\ of\ Investment} \times 100 $$</p>
+
+        <aside class="notes">
+          Explain the ROI formula with an example.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+    Reveal.initialize({
+      hash: true,
+      plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+    });
+  </script>
+
+</body>
+</html>
